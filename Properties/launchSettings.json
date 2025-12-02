@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "EbstoreAgent": {
+      "commandName": "Project",
+      "commandLineArgs": "file-sync config-1.json"
+    }
+  }
+}
